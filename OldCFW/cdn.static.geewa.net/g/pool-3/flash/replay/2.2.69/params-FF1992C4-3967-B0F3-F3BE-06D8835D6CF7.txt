@@ -1,0 +1,3 @@
+﻿{
+	"publicServerURL":"http://public.gews.cz/public/gateway.ashx"
+}
